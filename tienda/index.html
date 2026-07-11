@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inventario V.A — Gestión simple para tu negocio</title>
+  <meta name="description" content="Gestioná clientes, inventario, proveedores, ventas y gastos en un solo lugar." />
+  <style>
+    :root {
+      --primary: #2f6fed;
+      --primary-dark: #1f4fbd;
+      --text: #1c2333;
+      --muted: #6b7280;
+      --border: #e3e7ef;
+      --bg: #f4f6fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      padding: 56px 20px 72px;
+      text-align: center;
+    }
+    .hero img.icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+    }
+    .hero p {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: 16px;
+      color: #dbe6ff;
+    }
+    main {
+      max-width: 880px;
+      margin: -40px auto 0;
+      padding: 0 20px 60px;
+    }
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 18px rgba(20, 30, 60, 0.06);
+    }
+    h2 {
+      font-size: 20px;
+      margin: 0 0 16px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .features li {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 14px;
+    }
+    .features li strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+    .screenshots {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+    }
+    .screenshots img {
+      height: 380px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .pricing {
+      text-align: center;
+    }
+    .price {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 6px 0;
+    }
+    .price-note {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+    .buy-button {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px 36px;
+      border-radius: 12px;
+      transition: background 0.15s;
+    }
+    .buy-button:hover {
+      background: var(--primary-dark);
+    }
+    .how-it-works {
+      counter-reset: step;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .how-it-works li {
+      position: relative;
+      padding-left: 40px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .how-it-works li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 20px;
+    }
+    footer a {
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <img class="icon" src="assets/icon-512.png" alt="Ícono de Inventario V.A" />
+    <h1>Inventario V.A</h1>
+    <p>Gestioná clientes, inventario, proveedores, ventas y gastos en un solo lugar, sin conexión a internet.</p>
+  </div>
+
+  <main>
+    <section class="card">
+      <h2>Qué incluye</h2>
+      <ul class="features">
+        <li><strong>📋 Clientes</strong>Cargá los datos de contacto de tus clientes y accedé a ellos cuando los necesites.</li>
+        <li><strong>📦 Inventario</strong>Productos con precio, costo, stock, categoría y SKU. Aviso visual de stock bajo.</li>
+        <li><strong>🚚 Proveedores</strong>Registro de proveedores, asociados a los productos que te venden.</li>
+        <li><strong>💰 Ventas</strong>Registrá ventas por producto y cantidad; el stock se descuenta solo y queda historial.</li>
+        <li><strong>🧾 Gastos</strong>Anotá los gastos de tu negocio por concepto, categoría y fecha.</li>
+        <li><strong>📊 Resumen</strong>Ventas y gastos del mes, ganancia estimada, valor del inventario y stock bajo, de un vistazo.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Así se ve</h2>
+      <div class="screenshots">
+        <img src="assets/screenshots/1-resumen.png" alt="Pantalla de resumen" />
+        <img src="assets/screenshots/2-inventario.png" alt="Pantalla de inventario" />
+        <img src="assets/screenshots/3-ventas.png" alt="Pantalla de ventas" />
+        <img src="assets/screenshots/4-clientes.png" alt="Pantalla de clientes" />
+        <img src="assets/screenshots/5-gastos.png" alt="Pantalla de gastos" />
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Cómo funciona la compra</h2>
+      <ol class="how-it-works">
+        <li>Pagás una sola vez con Mercado Pago haciendo clic en el botón de abajo.</li>
+        <li>Te contactamos por el mail o teléfono que dejes en el pago para enviarte la app.</li>
+        <li>Instalás el archivo en tu celular Android (te mandamos el instructivo) y listo, acceso de por vida.</li>
+      </ol>
+    </section>
+
+    <section class="card pricing">
+      <h2>Acceso de por vida</h2>
+      <div class="price">$10.000</div>
+      <div class="price-note">Pago único · sin suscripción · sin conexión a internet requerida</div>
+      <a class="buy-button" href="#" id="buy-link">Comprar ahora</a>
+    </section>
+  </main>
+
+  <footer>
+    ¿Dudas o consultas? Escribinos a <a href="mailto:naniarzamendia@gmail.com">naniarzamendia@gmail.com</a>
+  </footer>
+</body>
+</html>
